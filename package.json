@@ -1,0 +1,22 @@
+{
+  "name": "qfx-statement-ledger-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit Quicken .QFX and .OFX files with exact BigInt cents and duplicate FITID detection",
+  "type": "module",
+  "bin": {
+    "qfx-statement-ledger-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "cli",
+    "audit",
+    "local",
+    "zero-dependency"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/qfx-to-qbo"
+}
